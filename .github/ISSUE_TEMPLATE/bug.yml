@@ -1,0 +1,38 @@
+name: 故障反馈 / Bug report
+description: 活动识别、阅读、奖励或校准
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: "请遮挡游戏昵称、账号和通知。 Public report — remove personal data."
+  - type: input
+    id: environment
+    attributes:
+      label: 设备型号、Android 和应用版本 / Device and versions
+      placeholder: "Android 14 · 0.8 · 2400×1080"
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: 出现问题的位置 / Area
+      options:
+        - 活动列表
+        - 分话选择
+        - 播放或暂停
+        - 奖励或返回
+        - 校准
+        - 其他
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤 / Steps to reproduce
+      description: 请注明游戏版本、筛选条件和悬浮条提示。
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: 预期和实际结果 / Expected and actual behavior
+    validations:
+      required: true
