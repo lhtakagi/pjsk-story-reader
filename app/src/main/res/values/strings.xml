@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">舞台剧情助手</string>
+    <string name="service_description">仅在国服游戏位于前台且你点下开始后识别画面并操作剧情。截图仅在设备上处理。</string>
+</resources>

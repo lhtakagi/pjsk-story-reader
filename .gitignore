@@ -1,0 +1,9 @@
+.gradle/
+local.properties
+**/build/
+*.apk
+
+*.keystore
+*.jks
+*.idsig
+!/downloads/StoryReader-0.8.apk
